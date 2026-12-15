@@ -1,6 +1,5 @@
 """
 Task 03: End-to-End Bioinformatics Analysis Pipeline
-Runs a 4-step sequence analysis pipeline on a FASTA file and keeps all intermediate outputs.
 Usage: python run_pipeline.py
 """
 
@@ -8,7 +7,7 @@ import csv
 from pathlib import Path
 
 # =============================================================================
-# PIPELINE PARAMETERS (All configurable settings in one place)
+
 # =============================================================================
 INPUT_FASTA = Path("data/hbb.fasta")
 OUTPUT_DIR = Path("results")
